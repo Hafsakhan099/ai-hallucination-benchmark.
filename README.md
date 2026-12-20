@@ -1,4 +1,8 @@
 # Measuring AI Hallucination: 100 Fact Questions, Two AI Tools
+Name:   Hafsa Habib
+Roll no: 2510326
+Name: Isbah Gull
+Roll no: 2510334
 
 Data Science (Probability & Statistics) end-semester project, Project 10.
 
