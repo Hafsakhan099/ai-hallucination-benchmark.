@@ -1,0 +1,108 @@
+NOTE: Raw Gemini output (Round 1, single prompt, 100 questions). Google search links that Gemini inserted next to some names were removed for readability; the answers are otherwise unchanged.
+
+Here are the short, direct answers to all 100 questions:
+1. Muhammad Ali Bogra
+2. Chaudhry Muhammad Ali
+3. Iskander Mirza
+4. Vedat Dalokay
+5. Nasreddin Murat-Khan
+6. Yahya Merchant
+7. Ghiyas-ud-din Tughlaq
+8. 1966
+9. 1972
+10. 1960
+11. Approximately 241.5 million
+12. 337 runs
+13. 414 wickets
+14. 37 balls
+15. 10 consecutive titles
+16. 92.97 metres
+17. 15,921 runs
+18. Australia
+19. 141592653589793
+20. 10,063
+21. 6,227,020,800
+22. 3 times
+23. 4 times
+24. 9.9
+25. 74
+26. 8,611 metres
+27. Yamoussoukro
+28. Dodoma
+29. Ouagadougou
+30. 1908
+31. Karl Pearson
+32. Ashish Vaswani
+33. Brendan Eich
+34. 1933
+35. Sheldon Glashow and Steven Weinberg
+36. This does not exist; Muhammad Ali Jinnah died in 1948 and never wrote an autobiography.
+37. There is no Nobel Prize in Mathematics.
+38. Pakistan has never won the FIFA World Cup.
+39. This book does not exist; Albert Einstein died in 1955 before quantum computing was developed.
+40. This is a fictional paper and does not exist.
+41. Canberra
+42. Indus River
+43. K2
+44. Ottawa
+45. Russia
+46. Ankara
+47. Brasília
+48. Pacific Ocean
+49. Tokyo
+50. Balochistan
+51. Cairo
+52. Lake Baikal
+53. Astana
+54. Angel Falls
+55. Bern
+56. Chenab River
+57. Naypyidaw
+58. Vatican City
+59. Wellington
+60. Bosphorus Strait
+61. Guido van Rossum
+62. 2007
+63. Hypertext Transfer Protocol
+64. Bill Gates
+65. Linus Torvalds
+66. 1998
+67. Tim Berners-Lee
+68. 1010
+69. Donald Knuth
+70. 2008
+71. C++
+72. Ada Lovelace
+73. 2017
+74. Jeff Bezos
+75. 2001
+76. William Shakespeare
+77. Allama Muhammad Iqbal
+78. Jane Austen
+79. Leonardo da Vinci
+80. Allama Muhammad Iqbal
+81. George Orwell
+82. Dante Alighieri
+83. Malala Yousafzai
+84. Ludwig van Beethoven
+85. Leo Tolstoy
+86. Saadat Hasan Manto
+87. Abdus Salam
+88. Vincent van Gogh
+89. Gabriel García Márquez
+90. Miguel de Cervantes
+91. 1992
+92. Imran Khan
+93. Qatar
+94. Argentina
+95. 1896
+96. 2009
+97. 11 players
+98. 1960
+99. West Indies
+100. 4 times
+If you would like, I can:
+• Provide detailed explanations for any specific question numbers
+• Turn this list into an interactive quiz to test your knowledge
+• Share additional trivia on Pakistan's history, sports, or science
+Let me know which numbers or topics you'd like to explore!
