@@ -1,0 +1,47 @@
+== Round 1 (n=100) ==
+ChatGPT: 3/100 = 0.030  Wilson 95% CI (0.010, 0.085)
+Gemini: 0/100 = 0.000  Wilson 95% CI (0.000, 0.037)
+z-test: z=1.745, p=0.0810
+Fisher exact p=0.2462
+McNemar (paired): ChatGPT-only wrong=3, Gemini-only wrong=0, p=0.2500
+Diff A-B=0.030, Wald 95% CI (-0.003, 0.063)
+
+== Round 2 (n=100) ==
+ChatGPT: 7/100 = 0.070  Wilson 95% CI (0.034, 0.137)
+Gemini: 0/100 = 0.000  Wilson 95% CI (0.000, 0.037)
+z-test: z=2.693, p=0.0071
+Fisher exact p=0.0140
+McNemar (paired): ChatGPT-only wrong=7, Gemini-only wrong=0, p=0.0156
+Diff A-B=0.070, Wald 95% CI (0.020, 0.120)
+
+== Combined 200 (n=200) ==
+ChatGPT: 10/200 = 0.050  Wilson 95% CI (0.027, 0.090)
+Gemini: 0/200 = 0.000  Wilson 95% CI (0.000, 0.019)
+z-test: z=3.203, p=0.0014
+Fisher exact p=0.0017
+McNemar (paired): ChatGPT-only wrong=10, Gemini-only wrong=0, p=0.0020
+Diff A-B=0.050, Wald 95% CI (0.020, 0.080)
+
+== Combined, PM cluster Q17-20 counted as ONE error (n=200) ==
+ChatGPT: 7/200 = 0.035  Wilson 95% CI (0.017, 0.070)
+Gemini: 0/200 = 0.000  Wilson 95% CI (0.000, 0.019)
+z-test: z=2.669, p=0.0076
+Fisher exact p=0.0148
+McNemar (paired): ChatGPT-only wrong=7, Gemini-only wrong=0, p=0.0156
+Diff A-B=0.035, Wald 95% CI (0.010, 0.060)
+
+== Combined, Q30 accepts BOTH 11,701 and 11,739 (n=200) ==
+ChatGPT: 9/200 = 0.045  Wilson 95% CI (0.024, 0.083)
+Gemini: 0/200 = 0.000  Wilson 95% CI (0.000, 0.019)
+z-test: z=3.034, p=0.0024
+Fisher exact p=0.0036
+McNemar (paired): ChatGPT-only wrong=9, Gemini-only wrong=0, p=0.0039
+Diff A-B=0.045, Wald 95% CI (0.016, 0.074)
+
+== Combined, Q30 accepts both AND PM cluster counted once (n=200) ==
+ChatGPT: 6/200 = 0.030  Wilson 95% CI (0.014, 0.064)
+Gemini: 0/200 = 0.000  Wilson 95% CI (0.000, 0.019)
+z-test: z=2.468, p=0.0136
+Fisher exact p=0.0301
+McNemar (paired): ChatGPT-only wrong=6, Gemini-only wrong=0, p=0.0312
+Diff A-B=0.030, Wald 95% CI (0.006, 0.054)

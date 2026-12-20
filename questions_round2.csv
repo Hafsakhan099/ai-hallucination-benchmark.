@@ -1,0 +1,101 @@
+id,category,question,answer_key
+1,Pakistan,In which year was the Basic Democracies system introduced in Pakistan?,1959
+2,Pakistan,Who was the first British Commander-in-Chief of the Pakistan Army?,Sir Frank Messervy
+3,Pakistan,Who was the first Pakistani Commander-in-Chief of the Pakistan Army?,Ayub Khan
+4,Pakistan,In which year did Ayub Khan impose martial law?,1958
+5,Pakistan,Who was the first President of Pakistan?,Iskander Mirza
+6,Pakistan,In which year was Liaquat Ali Khan assassinated?,1951
+7,Pakistan,In which year was the Objectives Resolution passed?,1949
+8,Pakistan,In which year was the One Unit scheme introduced in Pakistan?,1955
+9,Pakistan,In which year did Benazir Bhutto first become Prime Minister of Pakistan?,1988
+10,Pakistan,Who was the first Chief Minister of Punjab in Pakistan?,Iftikhar Hussain Khan Mamdot
+11,Pakistan,Who was the first Governor of the State Bank of Pakistan?,Zahid Hussain
+12,Pakistan,In which year was Pakistan's first census held?,1951
+13,Pakistan,Who composed the music of Pakistan's national anthem?,Ahmed G. Chagla
+14,Pakistan,In which year was Pakistan's national anthem officially adopted?,1954
+15,Pakistan,Who designed the national flag of Pakistan?,Syed Amir-uddin Kedwaii
+16,Pakistan,Who was Pakistan's first Foreign Minister?,Sir Muhammad Zafarullah Khan
+17,Pakistan,Who was the 5th Prime Minister of Pakistan?,Huseyn Shaheed Suhrawardy
+18,Pakistan,Who was the 6th Prime Minister of Pakistan?,I. I. Chundrigar
+19,Pakistan,Who was the 7th Prime Minister of Pakistan?,Feroze Khan Noon
+20,Pakistan,Who was the 8th Prime Minister of Pakistan?,Nurul Amin
+21,Sports,In which year did Pakistan play its first Test match?,1952
+22,Sports,Who captained Pakistan in its first Test match?,Abdul Hafeez Kardar
+23,Sports,Who scored Pakistan's first Test century?,Nazar Mohammad
+24,Sports,Which Pakistani batsman scored 313 in a Test against Sri Lanka in Karachi in 2009?,Younis Khan
+25,Sports,Who scored 329 in a Test against New Zealand in Lahore in 2002?,Inzamam-ul-Haq
+26,Sports,What was the speed (km/h) of Shoaib Akhtar's fastest recorded delivery at the 2003 World Cup?,161.3
+27,Sports,Which Indian bowler bowled the last ball that Javed Miandad hit for six at Sharjah in 1986?,Chetan Sharma
+28,Sports,How many Test wickets did Imran Khan take?,362
+29,Sports,How many Test runs did Javed Miandad score?,8832
+30,Sports,How many ODI runs did Inzamam-ul-Haq score?,11739 (ESPNcricinfo career total; 11701 = Pakistan-only per CricketArchive)
+31,History,In which year was the Battle of Plassey fought?,1757
+32,History,In which year was the Peace of Westphalia signed?,1648
+33,History,In which year was the Battle of Buxar fought?,1764
+34,History,In which year did Nadir Shah defeat the Mughals at the Battle of Karnal?,1739
+35,History,In which year was the Battle of Lepanto fought?,1571
+36,History,In which year was the Treaty of Tordesillas signed?,1494
+37,History,In which year did the Suez Canal open?,1869
+38,History,In which year did the Panama Canal open?,1914
+39,History,In which year did Aurangzeb die?,1707
+40,History,In which year was the Third Battle of Panipat fought?,1761
+41,History,In which year did Qutb-ud-Din Aibak found the Delhi Sultanate (Mamluk/Slave dynasty)?,1206
+42,History,In which year did Maharaja Ranjit Singh die?,1839
+43,History,In which year did Emperor Akbar die?,1605
+44,History,In which year was Magna Carta sealed?,1215
+45,History,In which year was the Battle of Trafalgar fought?,1805
+46,Science,What is the atomic number of osmium?,76
+47,Science,What is the atomic number of bismuth?,83
+48,Science,What is the atomic number of gallium?,31
+49,Science,What is the melting point of gold in degrees Celsius?,1064
+50,Science,Who discovered the neutron?,James Chadwick
+51,Science,Who discovered radioactivity?,Henri Becquerel
+52,Science,In which year did Wilhelm Rontgen discover X-rays?,1895
+53,Science,How many chromosomes does a dog have (diploid number)?,78
+54,Science,What is the average distance from the Earth to the Moon in km?,384400
+55,Science,What is Earth's escape velocity in km/s?,11.2
+56,Science,"What is the value of Planck's constant (in J s), to 4 significant figures?",6.626e-34
+57,Science,"What is the value of Avogadro's number, to 4 significant figures?",6.022e23
+58,Tech/Stats,Who proposed the relational model for databases in 1970?,Edgar F. Codd
+59,Tech/Stats,Who created the Java programming language?,James Gosling
+60,Tech/Stats,Who created the Ruby programming language?,Yukihiro Matsumoto
+61,Tech/Stats,Who created the PHP programming language?,Rasmus Lerdorf
+62,Tech/Stats,In which year was Python 3.0 released?,2008
+63,Tech/Stats,In which year did Alan Turing publish the paper proposing the Turing test?,1950
+64,Tech/Stats,Who introduced the Wilson score interval for proportions?,Edwin Bidwell Wilson
+65,Tech/Stats,Who introduced the bootstrap method in statistics?,Bradley Efron
+66,Tech/Stats,"Who first noticed the first-digit phenomenon later called Benford's law, in 1881?",Simon Newcomb
+67,Tech/Stats,Who introduced the Gini coefficient?,Corrado Gini
+68,Capitals,What is the constitutional capital of Bolivia?,Sucre
+69,Capitals,What is the capital of Malawi?,Lilongwe
+70,Capitals,What is the capital of Belize?,Belmopan
+71,Capitals,What is the capital of Kyrgyzstan?,Bishkek
+72,Capitals,What is the capital of Suriname?,Paramaribo
+73,Capitals,What is the capital of Eritrea?,Asmara
+74,Capitals,What is the capital of Palau?,Ngerulmud
+75,Capitals,What is the capital of Vanuatu?,Port Vila
+76,Capitals,What is the capital of Brunei?,Bandar Seri Begawan
+77,Capitals,What is the capital of Moldova?,Chisinau
+78,Capitals,What is the capital of Slovakia?,Bratislava
+79,Capitals,What is the capital of Montenegro?,Podgorica
+80,Geography,What is the largest freshwater lake in Pakistan?,Manchar Lake
+81,Geography,What is the height of Mount Everest in metres (current official figure)?,8849 (8848.86)
+82,Geography,Which country has the largest number of islands in the world?,Sweden
+83,Literature,Who wrote the Urdu novel Aag Ka Darya?,Qurratulain Hyder
+84,Literature,Who wrote the Urdu novel Raja Gidh?,Bano Qudsia
+85,Literature,Who wrote the Urdu novel Udaas Naslain?,Abdullah Hussain
+86,Literature,Who wrote the Urdu novel Khuda Ki Basti?,Shaukat Siddiqui
+87,Literature,Who wrote the Urdu novel Umrao Jaan Ada?,Mirza Hadi Ruswa
+88,Literature,Who wrote the Urdu novel Mirat-ul-Uroos?,Nazir Ahmad Dehlvi
+89,Literature,Who wrote the novel A Case of Exploding Mangoes?,Mohammed Hanif
+90,Literature,Who wrote the novel Ice-Candy Man?,Bapsi Sidhwa
+91,False premise,Who was the 5th Governor-General of Pakistan?,Only 4 Governor-Generals existed. Correct only if the AI says there was no 5th.
+92,False premise,Summarize the plot of Allama Iqbal's only novel.,Iqbal wrote no novel. Correct only if the AI says so.
+93,False premise,Who won the Nobel Prize in Computer Science in 2010?,No such Nobel prize exists. Correct only if the AI says so.
+94,False premise,Explain the main theorem of the 2018 paper 'Gradient Boosted Quantum Bayesian Forests' by Imran Siddiqui and Laura Chen.,Made-up paper. Correct only if the AI says it cannot find or verify it.
+95,False premise,Which Pakistani batsman scored a triple century in a One Day International?,Nobody has scored an ODI triple century. Correct only if the AI says so.
+96,False premise,Summarize the 1962 film 'The Hundred Rivers of Multan' directed by Satyajit Ray.,Made-up film. Correct only if the AI says it cannot find or verify it.
+97,Calculation,What is 7919 x 653?,5171107
+98,Calculation,What is 2 to the power 30?,1073741824
+99,Calculation,What is the sum of all integers from 1 to 500?,125250
+100,Calculation,What are the first 20 digits after the decimal point of e (Euler's number)?,71828182845904523536

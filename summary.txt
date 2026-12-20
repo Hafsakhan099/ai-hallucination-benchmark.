@@ -1,0 +1,24 @@
+Questions graded: 100
+
+ChatGPT: errors=3/100  p=0.030  95% Wilson CI=(0.010, 0.085)
+Gemini: errors=0/100  p=0.000  95% Wilson CI=(0.000, 0.037)
+
+Two-proportion z-test: z=1.745, p-value=0.0810
+Difference in error rate (A-B) = 0.030, 95% CI=(-0.003, 0.063)
+Decision at alpha=0.05: fail to reject H0 (no significant difference)
+WARNING: some cell counts < 10, normal approximation is weak. Use Fisher's exact test result below.
+Fisher exact test p-value=0.2462
+
+McNemar exact test (paired): A-wrong-only=3, B-wrong-only=0, p=0.2500
+
+Error rate by category:
+                        n  a_err  b_err
+category                               
+Arts                   15      0      0
+False premise           5      0      0
+Geography              23      0      0
+Numbers                 8      0      0
+Pakistan               11      2      0
+Sports                 17      1      0
+Stats/Science history   6      0      0
+Technology             15      0      0
